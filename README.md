@@ -72,6 +72,9 @@ _Platform to simulate real world environments._
   - Visual Content: SceneNet RGB-D
   - Action Space: continuous
   - Interactive: Yes
+- BotsTest AI Lab
+  - Platform: Browser-based 3D robotics & embodied-AI simulator (MuJoCo 4.2.0 WASM + Rapier3D) | [[homepage]](https://ai.botstest.com/)
+  - Robots & Tasks: 74 official `mujoco_menagerie` robots, 35 3D scenes, 41 tiered tasks
 
 ## Tasks
 
